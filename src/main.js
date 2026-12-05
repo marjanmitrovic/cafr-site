@@ -372,9 +372,36 @@ function render() {
           </button>
         </div>
 
-        <div class="shield">
-          ⚠️
-          <small>INCIDENT<br>SUPPORT</small>
+        <div class="shield" aria-hidden="true" style="border:0;clip-path:none;background:none;min-width:0">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" width="300" height="340" style="display:block;width:100%;height:100%;max-width:320px;overflow:visible" focusable="false">
+            <defs>
+              <linearGradient id="incident-badge-bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+                <stop offset="0" stop-color="#21476b"/>
+                <stop offset=".48" stop-color="#123352"/>
+                <stop offset="1" stop-color="#081f38"/>
+              </linearGradient>
+              <linearGradient id="incident-badge-edge" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+                <stop offset="0" stop-color="#e1efff"/>
+                <stop offset=".48" stop-color="#94b7da"/>
+                <stop offset="1" stop-color="#527ca5"/>
+              </linearGradient>
+              <linearGradient id="incident-badge-shine" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+                <stop offset="0" stop-color="#c1dcf8" stop-opacity=".16"/>
+                <stop offset="1" stop-color="#c1dcf8" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M150 13 274 59 Q282 62 282 73 L282 151 C282 225 234 277 150 327 C66 277 18 225 18 151 L18 73 Q18 62 26 59Z" fill="#061a2d" opacity=".45" transform="translate(0 5)"/>
+            <path d="M150 13 274 59 Q282 62 282 73 L282 151 C282 225 234 277 150 327 C66 277 18 225 18 151 L18 73 Q18 62 26 59Z" fill="url(#incident-badge-bg)" stroke="url(#incident-badge-edge)" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M150 24 263 67 Q270 70 270 78 L270 151 C270 218 227 266 150 313 C73 266 30 218 30 151 L30 78 Q30 70 37 67Z" fill="none" stroke="#a9c5e1" stroke-opacity=".22" stroke-width="1.2"/>
+            <path d="M150 24 263 67 Q270 70 270 78 L270 95 C205 126 116 120 30 149 L30 78 Q30 70 37 67Z" fill="url(#incident-badge-shine)"/>
+            <path d="M127 76 Q105 80 85 92 Q85 122 101 145 M173 76 Q195 80 215 92 Q215 122 199 145" fill="none" stroke="#75aee5" stroke-width="4.5" stroke-linecap="round" opacity=".78"/>
+            <path d="M143 79 Q150 67 157 79 L191 138 Q197 149 185 149 H115 Q103 149 109 138Z" fill="#0b2947" stroke="#f4f9ff" stroke-width="5.5" stroke-linejoin="round"/>
+            <path d="M150 101 V122" stroke="#f4f9ff" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="150" cy="135" r="3.6" fill="#f4f9ff"/>
+            <text x="150" y="188" text-anchor="middle" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="2">INCIDENT</text>
+            <text x="150" y="215" text-anchor="middle" fill="#dbeafb" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="5">SUPPORT</text>
+            <path d="M126 243 H174" stroke="#73b8f5" stroke-width="3" stroke-linecap="round"/>
+          </svg>
         </div>
       </section>
 
