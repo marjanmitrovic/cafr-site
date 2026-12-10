@@ -1,0 +1,120 @@
+/* Final mobile layout for UČFR homepage sections. Loaded after app CSS. */
+@media (max-width: 720px) {
+  #app #about,
+  #app #tests.education-hub {
+    padding: 38px 20px 40px !important;
+    overflow: hidden;
+  }
+
+  #app #about .section-head,
+  #app #tests .section-head {
+    margin-bottom: 18px !important;
+  }
+
+  #app #about .section-head h2,
+  #app #tests .section-head h2 {
+    font-size: clamp(24px, 7vw, 30px) !important;
+    line-height: 1.15 !important;
+    margin-bottom: 8px !important;
+  }
+
+  #app #about .section-head p {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+
+  #app #about .grid.cards,
+  #app #tests .test-mode-grid {
+    display: flex !important;
+    flex-flow: row nowrap !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+    width: calc(100% + 20px) !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 4px 20px 14px 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #app #about .grid.cards::-webkit-scrollbar,
+  #app #tests .test-mode-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  #app #about .grid.cards > .card,
+  #app #tests .test-mode-grid > .test-mode-card,
+  #app #tests .test-mode-grid > #fotbaltesty-homepage-card {
+    flex: 0 0 82% !important;
+    width: 82% !important;
+    min-width: 82% !important;
+    max-width: 300px !important;
+    scroll-snap-align: start;
+    transform: none !important;
+    box-sizing: border-box;
+    border-radius: 16px !important;
+  }
+
+  #app #about .grid.cards > .card {
+    min-height: 230px !important;
+    padding: 20px !important;
+  }
+
+  #app #about .card .icon {
+    width: 44px !important;
+    height: 44px !important;
+    margin-bottom: 4px !important;
+  }
+
+  #app #about .card h3 {
+    margin: 12px 0 7px !important;
+    font-size: 18px !important;
+    line-height: 1.25 !important;
+  }
+
+  #app #about .card p {
+    min-height: 0 !important;
+    margin: 0 0 14px !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+
+  #app #tests .test-mode-grid > .test-mode-card,
+  #app #tests .test-mode-grid > #fotbaltesty-homepage-card {
+    min-height: 245px !important;
+    padding: 20px 16px !important;
+  }
+
+  #app #tests .test-mode-card .test-mode-icon {
+    width: 48px !important;
+    height: 48px !important;
+    min-height: 48px !important;
+    margin: 0 auto 12px !important;
+    font-size: 24px !important;
+  }
+
+  #app #tests .test-mode-card h3 {
+    margin: 0 0 8px !important;
+    font-size: 19px !important;
+    line-height: 1.25 !important;
+  }
+
+  #app #tests .test-mode-card p {
+    margin: 0 0 14px !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+
+  #app #tests .test-mode-card > button,
+  #app #tests .test-mode-card > a {
+    width: 100% !important;
+    min-height: 44px !important;
+    margin-top: auto !important;
+    box-sizing: border-box;
+    white-space: normal !important;
+  }
+}
