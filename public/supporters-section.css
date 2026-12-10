@@ -187,6 +187,8 @@ html.theme-dark .supporters-note {
 
 /* Linked partner cards remain visually consistent with available advertising slots. */
 .supporters-partner-link {
+  flex-direction: row;
+  gap: 12px;
   border-style: solid;
   color: var(--ucfr-text, #172033);
   text-decoration: none;
@@ -199,4 +201,20 @@ html.theme-dark .supporters-note {
 }
 .supporters-partner-link small {
   color: var(--blue, #1768b0);
+}
+
+.supporters-partner-logo {
+  display: block;
+  flex: none;
+  width: 84px;
+  height: auto;
+  padding: 5px 6px;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.supporters-partner-copy {
+  display: grid;
+  min-width: 0;
+  text-align: left;
 }

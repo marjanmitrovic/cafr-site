@@ -8,6 +8,7 @@
       description: 'Místo pro reklamní partnery, sponzory a dárce, kteří podporují činnost UČFR.',
       tabsLabel: 'Partneři a podpora UČFR',
       advertising: 'Reklama',
+      refGuideLink: 'Ref Guide – otevřít web v nové záložce',
       sponsors: 'Sponzoři',
       donors: 'Dárci',
       adPartner: 'Reklamní partner',
@@ -24,6 +25,7 @@
       description: 'A discreet place for advertising partners, sponsors and donors who support the work of UČFR.',
       tabsLabel: 'UČFR partners and support',
       advertising: 'Advertising',
+      refGuideLink: 'Ref Guide – open website in a new tab',
       sponsors: 'Sponsors',
       donors: 'Donors',
       adPartner: 'Advertising partner',
@@ -72,9 +74,12 @@
           <div class="supporters-panels">
             <div class="supporters-panel supporters-panel-ad">
               <div class="supporters-slot-grid">
-                <a class="supporters-placeholder supporters-partner-link" href="https://www.ref-guide.cz/" target="_blank" rel="noopener noreferrer" aria-label="Ref Guide – otevřít web v nové záložce">
-                  <span>Ref Guide</span>
-                  <small>www.ref-guide.cz ↗</small>
+                <a class="supporters-placeholder supporters-partner-link" href="https://www.ref-guide.cz/" target="_blank" rel="noopener noreferrer" aria-label="${t.refGuideLink}">
+                  <img class="supporters-partner-logo" src="/assets/ref-guide-rg.png" width="690" height="262" alt="" loading="lazy">
+                  <span class="supporters-partner-copy">
+                    <strong>Ref Guide</strong>
+                    <small>www.ref-guide.cz ↗</small>
+                  </span>
                 </a>
                 <div class="supporters-placeholder">
                   <span>${t.adPartner}</span>
