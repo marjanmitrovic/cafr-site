@@ -287,11 +287,13 @@
 }
 
 /* Mobile home: keep pillars and education cards in a single swipeable row. */
-@media (max-width: 720px) {
+@media (max-width: 767px) {
   #app #about,
   #app #tests.education-hub {
-    padding-top: 40px;
-    padding-bottom: 42px;
+    padding-top: 32px !important;
+    padding-bottom: 34px !important;
+    min-width: 0;
+    max-width: 100%;
   }
 
   #app #about .section-head,
@@ -304,14 +306,16 @@
     display: flex !important;
     flex-flow: row nowrap !important;
     align-items: stretch !important;
-    justify-content: flex-start;
+    justify-content: flex-start !important;
+    grid-template-columns: none !important;
     gap: 12px !important;
     width: 100% !important;
-    max-width: 100%;
-    min-width: 0;
-    overflow-x: auto;
-    overflow-y: hidden;
-    padding: 5px 0 14px;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    padding: 5px 0 12px !important;
     scroll-snap-type: x proximity;
     overscroll-behavior-x: contain;
     scrollbar-width: thin;
@@ -321,9 +325,11 @@
   #app #about .grid.cards > .card,
   #app #tests .test-mode-grid > .test-mode-card,
   #app #tests .test-mode-grid > #fotbaltesty-homepage-card {
-    flex: 0 0 min(76%, 250px);
-    min-width: 0;
-    max-width: 100%;
+    flex: 0 0 min(76%, 250px) !important;
+    width: min(76%, 250px) !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
     scroll-snap-align: start;
     overflow-wrap: anywhere;
     border-radius: 16px !important;
@@ -331,7 +337,8 @@
   }
 
   #app #about .grid.cards > .card {
-    padding: 18px;
+    padding: 16px !important;
+    min-height: 0 !important;
   }
 
   #app #about .card .icon {
@@ -353,7 +360,7 @@
 
   #app #tests .test-mode-grid > .test-mode-card,
   #app #tests .test-mode-grid > #fotbaltesty-homepage-card {
-    min-height: 255px !important;
+    min-height: 220px !important;
     padding: 18px 14px !important;
   }
 
