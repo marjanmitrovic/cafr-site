@@ -8,6 +8,7 @@
       description: 'Místo pro reklamní partnery, sponzory a dárce, kteří podporují činnost UČFR.',
       tabsLabel: 'Partneři a podpora UČFR',
       advertising: 'Reklama',
+      refGuideLink: 'Ref Guide – otevřít web v nové záložce',
       sponsors: 'Sponzoři',
       donors: 'Dárci',
       adPartner: 'Reklamní partner',
@@ -24,6 +25,7 @@
       description: 'A discreet place for advertising partners, sponsors and donors who support the work of UČFR.',
       tabsLabel: 'UČFR partners and support',
       advertising: 'Advertising',
+      refGuideLink: 'Ref Guide – open website in a new tab',
       sponsors: 'Sponsors',
       donors: 'Donors',
       adPartner: 'Advertising partner',
@@ -72,16 +74,11 @@
           <div class="supporters-panels">
             <div class="supporters-panel supporters-panel-ad">
               <div class="supporters-slot-grid">
-                <a class="supporters-placeholder supporters-partner-link" href="https://www.ref-guide.cz/" target="_blank" rel="noopener noreferrer" aria-label="Ref Guide – otevřít web v nové záložce">
-                  <span class="supporters-partner-brand">
-                    <svg class="supporters-partner-logo-svg" viewBox="0 0 118 42" role="img" aria-label="RG logo" xmlns="http://www.w3.org/2000/svg">
-                      <path fill="currentColor" d="M1 1h7v40H1zM14 1h42v8H29l-15 12 15 12h27v8H26L9 27V15L26 1h30v8H29L18 21l11 12h27V1h8v40h-8V1z"/>
-                      <path fill="currentColor" d="M72 1h44v8H82v24h26V26H93v-8h23v23H72z"/>
-                    </svg>
-                    <span class="supporters-partner-text">
-                      <strong>Ref Guide</strong>
-                      <small>www.ref-guide.cz ↗</small>
-                    </span>
+                <a class="supporters-placeholder supporters-partner-link" href="https://www.ref-guide.cz/" target="_blank" rel="noopener noreferrer" aria-label="${t.refGuideLink}">
+                  <img class="supporters-partner-logo" src="/assets/ref-guide-rg.png" width="690" height="262" alt="" loading="lazy">
+                  <span class="supporters-partner-copy">
+                    <strong>Ref Guide</strong>
+                    <small>www.ref-guide.cz ↗</small>
                   </span>
                 </a>
                 <div class="supporters-placeholder">
