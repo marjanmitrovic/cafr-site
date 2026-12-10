@@ -200,3 +200,32 @@ html.theme-dark .supporters-note {
 .supporters-partner-link small {
   color: var(--blue, #1768b0);
 }
+
+.supporters-partner-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.supporters-partner-logo {
+  width: 58px;
+  max-height: 32px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+.supporters-partner-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.15;
+}
+.supporters-partner-text strong {
+  color: var(--ucfr-text, #172033);
+  font-size: 12px;
+  font-weight: 800;
+}
+.supporters-partner-text small {
+  margin-top: 4px;
+  color: var(--blue, #1768b0);
+  font-size: 9.5px;
+}
