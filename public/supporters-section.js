@@ -74,7 +74,10 @@
               <div class="supporters-slot-grid">
                 <a class="supporters-placeholder supporters-partner-link" href="https://www.ref-guide.cz/" target="_blank" rel="noopener noreferrer" aria-label="Ref Guide – otevřít web v nové záložce">
                   <span class="supporters-partner-brand">
-                    <img class="supporters-partner-logo" src="/assets/rg-logo.png?v=1" alt="RG logo">
+                    <svg class="supporters-partner-logo-svg" viewBox="0 0 118 42" role="img" aria-label="RG logo" xmlns="http://www.w3.org/2000/svg">
+                      <path fill="currentColor" d="M1 1h7v40H1zM14 1h42v8H29l-15 12 15 12h27v8H26L9 27V15L26 1h30v8H29L18 21l11 12h27V1h8v40h-8V1z"/>
+                      <path fill="currentColor" d="M72 1h44v8H82v24h26V26H93v-8h23v23H72z"/>
+                    </svg>
                     <span class="supporters-partner-text">
                       <strong>Ref Guide</strong>
                       <small>www.ref-guide.cz ↗</small>
