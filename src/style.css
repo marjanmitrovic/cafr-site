@@ -285,3 +285,123 @@
   color: #64748b;
   white-space: nowrap;
 }
+
+/* Mobile home: keep pillars and education cards in a single swipeable row. */
+@media (max-width: 767px) {
+  #app #about,
+  #app #tests.education-hub {
+    padding-top: 32px !important;
+    padding-bottom: 34px !important;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #app #about .section-head,
+  #app #tests .section-head {
+    margin-bottom: 22px;
+  }
+
+  #app #about .grid.cards,
+  #app #tests .test-mode-grid {
+    display: flex !important;
+    flex-flow: row nowrap !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    grid-template-columns: none !important;
+    gap: 12px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    padding: 5px 0 12px !important;
+    scroll-snap-type: x proximity;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #app #about .grid.cards > .card,
+  #app #tests .test-mode-grid > .test-mode-card,
+  #app #tests .test-mode-grid > #fotbaltesty-homepage-card {
+    flex: 0 0 min(76%, 250px) !important;
+    width: min(76%, 250px) !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+    overflow-wrap: anywhere;
+    border-radius: 16px !important;
+    transform: none !important;
+  }
+
+  #app #about .grid.cards > .card {
+    padding: 16px !important;
+    min-height: 0 !important;
+  }
+
+  #app #about .card .icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  #app #about .card h3 {
+    margin: 12px 0 6px;
+    font-size: 17px;
+  }
+
+  #app #about .card p {
+    min-height: 0;
+    margin: 0 0 6px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  #app #tests .test-mode-grid > .test-mode-card,
+  #app #tests .test-mode-grid > #fotbaltesty-homepage-card {
+    min-height: 220px !important;
+    padding: 18px 14px !important;
+  }
+
+  #app #tests .test-mode-card .test-mode-icon {
+    width: 46px !important;
+    height: 46px !important;
+    min-height: 46px;
+    margin: 0 auto 12px !important;
+    font-size: 23px !important;
+  }
+
+  #app #tests .test-mode-card .test-mode-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  #app #tests .test-mode-card h3 {
+    font-size: 18px !important;
+    margin-bottom: 8px !important;
+  }
+
+  #app #tests .test-mode-card p {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 12px !important;
+  }
+
+  #app #tests .test-mode-card > .primary,
+  #app #tests .test-mode-card > .secondary,
+  #app #tests .test-mode-card > .video-analysis-link,
+  #app #tests .test-mode-card > .fotbaltesty-button {
+    min-height: 44px !important;
+    padding: 9px 10px !important;
+    font-size: 14px !important;
+    white-space: normal;
+  }
+
+  #app #tests .ucfr-question-count-badge {
+    top: 8px;
+    right: 8px;
+    padding: 5px 7px;
+    font-size: 10px;
+  }
+}
