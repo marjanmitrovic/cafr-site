@@ -12,8 +12,7 @@ test('social previews point to a static PNG with the advertised dimensions', asy
     ([, key, value]) => [key, value]
   ));
   const url = new URL(tags.get('og:image'));
-  assert.equal(url.origin, new URL(tags.get('og:url')).origin);
-  assert.equal(url.protocol, 'https:');
+  assert.equal(url.origin, 'https://www.ucfr.cz');
   assert.equal(tags.get('og:image:secure_url'), url.href);
   assert.equal(tags.get('twitter:image'), url.href);
   assert.equal(tags.get('og:image:type'), 'image/png');
