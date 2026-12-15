@@ -5,6 +5,24 @@ import vm from 'node:vm';
 
 const source = await readFile(new URL('../public/ucfr-logo-runtime.js', import.meta.url), 'utf8');
 
+test('social previews point to a static PNG with the advertised dimensions', async () => {
+  const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  const tags = new Map(Array.from(
+    html.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]+)"/g),
+    ([, key, value]) => [key, value]
+  ));
+  const url = new URL(tags.get('og:image'));
+  assert.equal(url.origin, new URL(tags.get('og:url')).origin);
+  assert.equal(url.protocol, 'https:');
+  assert.equal(tags.get('og:image:secure_url'), url.href);
+  assert.equal(tags.get('twitter:image'), url.href);
+  assert.equal(tags.get('og:image:type'), 'image/png');
+  const png = await readFile(new URL('../public' + url.pathname, import.meta.url));
+  assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+  assert.equal(png.readUInt32BE(16), Number(tags.get('og:image:width')));
+  assert.equal(png.readUInt32BE(20), Number(tags.get('og:image:height')));
+});
+
 function runLogoRuntime(engine) {
   const intervals = new Map();
   const observers = [];
